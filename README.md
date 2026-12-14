@@ -1,44 +1,47 @@
 <div align="center">
-
-# qq2991807184 的开源导航
-
-**先找我自己的项目，再按用途找收藏。** 不再堆一大页杂项链接；常用方向放前面，细分类按需展开。
-
-**🌐 [我的官网](https://lvwan.shiqu.net/)**
-
-[📦 我的项目](#我的项目) · [🧩 复刻与改造](#复刻与改造) · [⭐ Star 收藏](#star-收藏) · [🔎 GitHub 全部收藏](https://github.com/qq2991807184?tab=stars) · [📚 全部仓库](https://github.com/qq2991807184?tab=repositories)
-
+  <img src="./assets/profile-banner.svg" alt="Games, AI, and Open Source" width="100%">
+  <h1>qq2991807184</h1>
+  <p><strong>AI 接口网关 · 英雄联盟客户端工具 · 开源探索</strong></p>
+  <p>关注模型接入与工具链，也持续探索英雄联盟客户端生态和数据工具。</p>
+  <p>
+    <a href="https://lvwan.shiqu.net/">🌐 个人官网</a> ·
+    <a href="https://github.com/qq2991807184?tab=repositories">📦 全部仓库</a> ·
+    <a href="https://github.com/qq2991807184?tab=stars">⭐ Star 收藏</a>
+  </p>
 </div>
 
 ---
 
-## 我的项目
+## 关注方向
 
-| 方向 | 项目 | 一句话说明 |
-|---|---|---|
-| 🤖 AI / 桌面工具 | [Deepseek-Desktop-Agent](https://github.com/qq2991807184/Deepseek-Desktop-Agent) | C# 桌面 Agent 与自动化实验 |
-| 🧰 AI / 客户端扩展 | [WorkDaddy](https://github.com/qq2991807184/WorkDaddy) | WorkBuddy、CodeBuddy 桌面端增强工具 |
-| 🧩 AI / 插件 | [dsh-our-free-model](https://github.com/qq2991807184/dsh-our-free-model) | DeepSeek Harness 插件项目 |
-| 🎮 游戏 / 数据工具 | [2991807184](https://github.com/qq2991807184/2991807184) | 英雄联盟客户端数据与工具项目 |
-| 🎮 游戏 / 工具 | [LoL-jiushu](https://github.com/qq2991807184/LoL-jiushu) | 英雄联盟客户端接口相关工具 |
-| 🧰 账号与效率 | [doubao-account-pool](https://github.com/qq2991807184/doubao-account-pool) | 豆包多账号管理实验 |
-| 🛠️ 账号与效率 | [workbuddy-switch](https://github.com/qq2991807184/workbuddy-switch) | WorkBuddy、CodeBuddy 账号切换工具 |
-| 📚 Agent 技能 | [taima-skills](https://github.com/qq2991807184/taima-skills) | Agent 技能与指令包集合 |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 AI 网关与模型接入</h3>
+      <p>折腾 OpenAI 兼容接口、本地网关和模型工具链。</p>
+      <a href="https://github.com/qq2991807184/2api">查看 2api</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 英雄联盟客户端工具</h3>
+      <p>关注客户端接口、数据整理与周边工具开发。</p>
+      <a href="https://github.com/qq2991807184/LoL-jiushu">查看 LoL-jiushu</a>
+    </td>
+  </tr>
+</table>
 
-## 复刻与改造
+## 近期项目
 
-从上游延伸、适配或重做的仓库单独放在这里，避免和原创项目、收藏混在一起。点进去可查看各仓库说明与上游来源。
-
-- [Xsdsh-purge](https://github.com/qq2991807184/Xsdsh-purge) — 基于已有项目继续适配的版本
-- [dsh-purge](https://github.com/qq2991807184/dsh-purge) — DeepSeek Harness 相关改造
-- [dsh-pj](https://github.com/qq2991807184/dsh-pj) — DeepSeek Harness 相关项目
-- [workbuddy-2api-panel](https://github.com/qq2991807184/workbuddy-2api-panel) — 基于上游项目扩展的多账号网关与面板
-
-[查看我全部的仓库和 Fork](https://github.com/qq2991807184?tab=repositories)
+| 项目 | 简介 |
+|---|---|
+| [Deepseek-Desktop-Agent](https://github.com/qq2991807184/Deepseek-Desktop-Agent) | C# 桌面 Agent 与自动化实验 |
+| [WorkDaddy](https://github.com/qq2991807184/WorkDaddy) | WorkBuddy、CodeBuddy 桌面端增强工具 |
+| [LoL-jiushu](https://github.com/qq2991807184/LoL-jiushu) | 英雄联盟客户端接口与数据工具 |
+| [2api](https://github.com/qq2991807184/2api) | OpenAI 兼容的本地 AI 网关 |
 
 ---
 
-## Star 收藏
+<details>
+<summary><strong>⭐ Star 收藏与技术书签</strong></summary>
 
 这里按「我会为了什么再来找它」分类。每个分类只放代表性收藏；完整、实时的收藏请用 [GitHub Stars 页面](https://github.com/qq2991807184?tab=stars)。
 
@@ -117,3 +120,4 @@
 **按我自己的使用场景整理，持续维护。**
 
 </div>
+</details>
